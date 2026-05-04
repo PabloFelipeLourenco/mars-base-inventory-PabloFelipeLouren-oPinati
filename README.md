@@ -4,3 +4,4 @@
 
 - Oxígeno (Nivel: 95%)
 - Agua (Nivel: 80%)
+- Energía (Nivel Crítico: 15%)
